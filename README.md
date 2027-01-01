@@ -9,7 +9,8 @@
 [![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~019d640e9104e360e5)
 [![Temsdeveloper Agency](https://img.shields.io/badge/Temsdeveloper-Agency_on_Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/1959313163914883567/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40Temsdeveloper-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/temsdeveloper)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%40Temsdeveloper-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/temsdeveloper)
+[![Facebook](https://img.shields.io/badge/Facebook-%40Temsdeveloper-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/temsdeveloper)
+[![TikTok](https://img.shields.io/badge/TikTok-%40Temsdeveloper-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@temsdeveloper)
 
 📍 Akure, Nigeria · 🌍 Working with clients worldwide · 💼 Open to new website projects
 
@@ -74,8 +75,6 @@ Responsive Web Design · Website Migration · SMTP & Contact Forms · Speed & Mo
 ## 🔗 Connect with Temsdeveloper
 
 - Instagram: [@Temsdeveloper](https://www.instagram.com/temsdeveloper)
-- X: [@Temsdeveloper](https://x.com/temsdeveloper)
-- LinkedIn: [@Temsdeveloper](https://www.linkedin.com/in/temsdeveloper)
 - Facebook: [@Temsdeveloper](https://www.facebook.com/temsdeveloper)
 - TikTok: [@Temsdeveloper](https://www.tiktok.com/@temsdeveloper)
 
