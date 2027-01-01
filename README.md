@@ -1,3 +1,5 @@
+![Temsdeveloper](banner.jpg)
+
 <div align="center">
 
 # Olowolafe Blessing
@@ -35,6 +37,13 @@ Every website I build is mobile-friendly, fast loading and easy for your custome
 | **Landing Page** | A focused page for a product, service, offer or ad campaign, built to convert |
 | **Redesign & Migration** | A fresh, modern look for your existing site, or a safe move to a new platform |
 | **WordPress Fixes** | Error fixes, contact form fixes, and email-not-sending / SMTP setup so your enquiries reach your inbox |
+
+## 🌟 Featured work
+
+| [![WordPress Business Website Design](work-wordpress.jpg)](https://www.upwork.com/freelancers/~019d640e9104e360e5) | [![WooCommerce Ecommerce Store](work-woocommerce.jpg)](https://www.upwork.com/freelancers/~019d640e9104e360e5) | [![Wix Website Redesign](work-wix.jpg)](https://www.upwork.com/freelancers/~019d640e9104e360e5) |
+| --- | --- | --- |
+| **[WordPress Business Website Design](https://www.upwork.com/freelancers/~019d640e9104e360e5)** | **[WooCommerce Ecommerce Store](https://www.upwork.com/freelancers/~019d640e9104e360e5)** | **[Wix Website Redesign](https://www.upwork.com/freelancers/~019d640e9104e360e5)** |
+| A professional WordPress + Elementor website that turns visitors into enquiries. | A complete WooCommerce store with products, checkout and payments ready to sell. | A fresh, modern Wix redesign that is easy to manage and built to convert. |
 
 ## 🧰 Tech stack
 
