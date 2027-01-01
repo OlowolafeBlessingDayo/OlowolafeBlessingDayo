@@ -13,6 +13,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%40Temsdeveloper-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/temsdeveloper)
 [![Facebook](https://img.shields.io/badge/Facebook-%40Temsdeveloper-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/temsdeveloper)
 [![TikTok](https://img.shields.io/badge/TikTok-%40Temsdeveloper-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@temsdeveloper)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Olowolafe_Blessing-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/32685461/olowolafe-blessing)
 
 📍 Akure, Nigeria · 🌍 Working with clients worldwide · 💼 Open to new website projects
 
@@ -86,6 +87,7 @@ Responsive Web Design · Website Migration · SMTP & Contact Forms · Speed & Mo
 - Instagram: [@Temsdeveloper](https://www.instagram.com/temsdeveloper)
 - Facebook: [@Temsdeveloper](https://www.facebook.com/temsdeveloper)
 - TikTok: [@Temsdeveloper](https://www.tiktok.com/@temsdeveloper)
+- Stack Overflow: [Olowolafe Blessing](https://stackoverflow.com/users/32685461/olowolafe-blessing)
 
 ---
 
